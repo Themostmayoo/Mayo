@@ -15,4 +15,4 @@ I barely go on pt fully but there's times !!
 main ints 
 SFAWTDE/DAWTDE, A ReGect, Let him go, Dandy's world, Toon Uninverse and Blocktales
 
-I never mind when people sit byt me or cuddle w me, u guys 2 sweet
+I never mind when people sit by me or cuddle w me, u guys 2 sweet
